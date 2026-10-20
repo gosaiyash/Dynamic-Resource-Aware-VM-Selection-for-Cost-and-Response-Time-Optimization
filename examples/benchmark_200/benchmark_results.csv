@@ -1,0 +1,4 @@
+algorithm,solver_time_seconds,total_objective_cost,makespan_seconds,average_wait_seconds,max_wait_seconds,aggregate_cpu_utilization_pct,aggregate_memory_utilization_pct,peak_aggregate_cpu_utilization_pct,peak_aggregate_memory_utilization_pct,completed_task_count,solver_optimality_proven,solver_status_message
+milp,0.942412,19.907061,92.771,13.2864,70.13,9.9357,10.4244,34.821,37.666,200,True,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+hungarian,0.007374,19.907061,92.44,12.9292,67.916,9.9713,10.4617,33.61,37.024,200,True,"Exact for this task-to-assignment-rank cost matrix, not for every unrestricted dynamic scheduling formulation."
+ga,0.384939,21.182609,122.054,13.5882,105.296,8.0294,7.9296,24.49,24.586,200,False,

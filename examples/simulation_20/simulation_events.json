@@ -1,0 +1,522 @@
+[
+  {
+    "sequence": 1,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0001",
+    "vm_id": "VM-003"
+  },
+  {
+    "sequence": 2,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0002",
+    "vm_id": "VM-004"
+  },
+  {
+    "sequence": 3,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0003",
+    "vm_id": "VM-035"
+  },
+  {
+    "sequence": 4,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0004",
+    "vm_id": "VM-021"
+  },
+  {
+    "sequence": 5,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0005",
+    "vm_id": "VM-033"
+  },
+  {
+    "sequence": 6,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0006",
+    "vm_id": "VM-012"
+  },
+  {
+    "sequence": 7,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0007",
+    "vm_id": "VM-035"
+  },
+  {
+    "sequence": 8,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0008",
+    "vm_id": "VM-027"
+  },
+  {
+    "sequence": 9,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0009",
+    "vm_id": "VM-054"
+  },
+  {
+    "sequence": 10,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0010",
+    "vm_id": "VM-056"
+  },
+  {
+    "sequence": 11,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0011",
+    "vm_id": "VM-021"
+  },
+  {
+    "sequence": 12,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0012",
+    "vm_id": "VM-052"
+  },
+  {
+    "sequence": 13,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0013",
+    "vm_id": "VM-056"
+  },
+  {
+    "sequence": 14,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0014",
+    "vm_id": "VM-020"
+  },
+  {
+    "sequence": 15,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0015",
+    "vm_id": "VM-055"
+  },
+  {
+    "sequence": 16,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0016",
+    "vm_id": "VM-034"
+  },
+  {
+    "sequence": 17,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0017",
+    "vm_id": "VM-019"
+  },
+  {
+    "sequence": 18,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0018",
+    "vm_id": "VM-042"
+  },
+  {
+    "sequence": 19,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0019",
+    "vm_id": "VM-020"
+  },
+  {
+    "sequence": 20,
+    "time_seconds": 0.0,
+    "event": "queued",
+    "task_id": "TASK-0020",
+    "vm_id": "VM-022"
+  },
+  {
+    "sequence": 21,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0001",
+    "vm_id": "VM-003",
+    "cpu_cores_reserved": 1,
+    "memory_gib_reserved": 3.31,
+    "estimated_finish_seconds": 7.959
+  },
+  {
+    "sequence": 22,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0002",
+    "vm_id": "VM-004",
+    "cpu_cores_reserved": 2,
+    "memory_gib_reserved": 58.24,
+    "estimated_finish_seconds": 10.811
+  },
+  {
+    "sequence": 23,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0006",
+    "vm_id": "VM-012",
+    "cpu_cores_reserved": 1,
+    "memory_gib_reserved": 4.44,
+    "estimated_finish_seconds": 24.497
+  },
+  {
+    "sequence": 24,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0017",
+    "vm_id": "VM-019",
+    "cpu_cores_reserved": 6,
+    "memory_gib_reserved": 2.9,
+    "estimated_finish_seconds": 12.727
+  },
+  {
+    "sequence": 25,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0014",
+    "vm_id": "VM-020",
+    "cpu_cores_reserved": 2,
+    "memory_gib_reserved": 5.64,
+    "estimated_finish_seconds": 25.396
+  },
+  {
+    "sequence": 26,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0019",
+    "vm_id": "VM-020",
+    "cpu_cores_reserved": 8,
+    "memory_gib_reserved": 6.58,
+    "estimated_finish_seconds": 13.235
+  },
+  {
+    "sequence": 27,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0011",
+    "vm_id": "VM-021",
+    "cpu_cores_reserved": 16,
+    "memory_gib_reserved": 28.04,
+    "estimated_finish_seconds": 16.969
+  },
+  {
+    "sequence": 28,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0020",
+    "vm_id": "VM-022",
+    "cpu_cores_reserved": 5,
+    "memory_gib_reserved": 45.28,
+    "estimated_finish_seconds": 15.904
+  },
+  {
+    "sequence": 29,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0008",
+    "vm_id": "VM-027",
+    "cpu_cores_reserved": 2,
+    "memory_gib_reserved": 36.23,
+    "estimated_finish_seconds": 26.344
+  },
+  {
+    "sequence": 30,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0005",
+    "vm_id": "VM-033",
+    "cpu_cores_reserved": 1,
+    "memory_gib_reserved": 3.91,
+    "estimated_finish_seconds": 7.842
+  },
+  {
+    "sequence": 31,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0016",
+    "vm_id": "VM-034",
+    "cpu_cores_reserved": 15,
+    "memory_gib_reserved": 9.29,
+    "estimated_finish_seconds": 17.383
+  },
+  {
+    "sequence": 32,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0007",
+    "vm_id": "VM-035",
+    "cpu_cores_reserved": 4,
+    "memory_gib_reserved": 18.72,
+    "estimated_finish_seconds": 15.04
+  },
+  {
+    "sequence": 33,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0003",
+    "vm_id": "VM-035",
+    "cpu_cores_reserved": 1,
+    "memory_gib_reserved": 2.12,
+    "estimated_finish_seconds": 13.167
+  },
+  {
+    "sequence": 34,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0018",
+    "vm_id": "VM-042",
+    "cpu_cores_reserved": 3,
+    "memory_gib_reserved": 11.88,
+    "estimated_finish_seconds": 17.849
+  },
+  {
+    "sequence": 35,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0012",
+    "vm_id": "VM-052",
+    "cpu_cores_reserved": 1,
+    "memory_gib_reserved": 4.22,
+    "estimated_finish_seconds": 16.042
+  },
+  {
+    "sequence": 36,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0009",
+    "vm_id": "VM-054",
+    "cpu_cores_reserved": 4,
+    "memory_gib_reserved": 24.93,
+    "estimated_finish_seconds": 20.45
+  },
+  {
+    "sequence": 37,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0015",
+    "vm_id": "VM-055",
+    "cpu_cores_reserved": 1,
+    "memory_gib_reserved": 7.57,
+    "estimated_finish_seconds": 20.776
+  },
+  {
+    "sequence": 38,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0013",
+    "vm_id": "VM-056",
+    "cpu_cores_reserved": 14,
+    "memory_gib_reserved": 1.49,
+    "estimated_finish_seconds": 15.664
+  },
+  {
+    "sequence": 39,
+    "time_seconds": 0.0,
+    "event": "started",
+    "task_id": "TASK-0010",
+    "vm_id": "VM-056",
+    "cpu_cores_reserved": 8,
+    "memory_gib_reserved": 25.47,
+    "estimated_finish_seconds": 16.32
+  },
+  {
+    "sequence": 40,
+    "time_seconds": 7.842,
+    "event": "completed",
+    "task_id": "TASK-0005",
+    "vm_id": "VM-033",
+    "cpu_cores_released": 1,
+    "memory_gib_released": 3.91
+  },
+  {
+    "sequence": 41,
+    "time_seconds": 7.959,
+    "event": "completed",
+    "task_id": "TASK-0001",
+    "vm_id": "VM-003",
+    "cpu_cores_released": 1,
+    "memory_gib_released": 3.31
+  },
+  {
+    "sequence": 42,
+    "time_seconds": 10.811,
+    "event": "completed",
+    "task_id": "TASK-0002",
+    "vm_id": "VM-004",
+    "cpu_cores_released": 2,
+    "memory_gib_released": 58.24
+  },
+  {
+    "sequence": 43,
+    "time_seconds": 12.727,
+    "event": "completed",
+    "task_id": "TASK-0017",
+    "vm_id": "VM-019",
+    "cpu_cores_released": 6,
+    "memory_gib_released": 2.9
+  },
+  {
+    "sequence": 44,
+    "time_seconds": 13.167,
+    "event": "completed",
+    "task_id": "TASK-0003",
+    "vm_id": "VM-035",
+    "cpu_cores_released": 1,
+    "memory_gib_released": 2.12
+  },
+  {
+    "sequence": 45,
+    "time_seconds": 13.235,
+    "event": "completed",
+    "task_id": "TASK-0019",
+    "vm_id": "VM-020",
+    "cpu_cores_released": 8,
+    "memory_gib_released": 6.58
+  },
+  {
+    "sequence": 46,
+    "time_seconds": 15.04,
+    "event": "completed",
+    "task_id": "TASK-0007",
+    "vm_id": "VM-035",
+    "cpu_cores_released": 4,
+    "memory_gib_released": 18.72
+  },
+  {
+    "sequence": 47,
+    "time_seconds": 15.664,
+    "event": "completed",
+    "task_id": "TASK-0013",
+    "vm_id": "VM-056",
+    "cpu_cores_released": 14,
+    "memory_gib_released": 1.49
+  },
+  {
+    "sequence": 48,
+    "time_seconds": 15.904,
+    "event": "completed",
+    "task_id": "TASK-0020",
+    "vm_id": "VM-022",
+    "cpu_cores_released": 5,
+    "memory_gib_released": 45.28
+  },
+  {
+    "sequence": 49,
+    "time_seconds": 16.042,
+    "event": "completed",
+    "task_id": "TASK-0012",
+    "vm_id": "VM-052",
+    "cpu_cores_released": 1,
+    "memory_gib_released": 4.22
+  },
+  {
+    "sequence": 50,
+    "time_seconds": 16.32,
+    "event": "completed",
+    "task_id": "TASK-0010",
+    "vm_id": "VM-056",
+    "cpu_cores_released": 8,
+    "memory_gib_released": 25.47
+  },
+  {
+    "sequence": 51,
+    "time_seconds": 16.969,
+    "event": "completed",
+    "task_id": "TASK-0011",
+    "vm_id": "VM-021",
+    "cpu_cores_released": 16,
+    "memory_gib_released": 28.04
+  },
+  {
+    "sequence": 52,
+    "time_seconds": 16.969,
+    "event": "started",
+    "task_id": "TASK-0004",
+    "vm_id": "VM-021",
+    "cpu_cores_reserved": 8,
+    "memory_gib_reserved": 40.45,
+    "estimated_finish_seconds": 30.816
+  },
+  {
+    "sequence": 53,
+    "time_seconds": 17.383,
+    "event": "completed",
+    "task_id": "TASK-0016",
+    "vm_id": "VM-034",
+    "cpu_cores_released": 15,
+    "memory_gib_released": 9.29
+  },
+  {
+    "sequence": 54,
+    "time_seconds": 17.849,
+    "event": "completed",
+    "task_id": "TASK-0018",
+    "vm_id": "VM-042",
+    "cpu_cores_released": 3,
+    "memory_gib_released": 11.88
+  },
+  {
+    "sequence": 55,
+    "time_seconds": 20.45,
+    "event": "completed",
+    "task_id": "TASK-0009",
+    "vm_id": "VM-054",
+    "cpu_cores_released": 4,
+    "memory_gib_released": 24.93
+  },
+  {
+    "sequence": 56,
+    "time_seconds": 20.776,
+    "event": "completed",
+    "task_id": "TASK-0015",
+    "vm_id": "VM-055",
+    "cpu_cores_released": 1,
+    "memory_gib_released": 7.57
+  },
+  {
+    "sequence": 57,
+    "time_seconds": 24.497,
+    "event": "completed",
+    "task_id": "TASK-0006",
+    "vm_id": "VM-012",
+    "cpu_cores_released": 1,
+    "memory_gib_released": 4.44
+  },
+  {
+    "sequence": 58,
+    "time_seconds": 25.396,
+    "event": "completed",
+    "task_id": "TASK-0014",
+    "vm_id": "VM-020",
+    "cpu_cores_released": 2,
+    "memory_gib_released": 5.64
+  },
+  {
+    "sequence": 59,
+    "time_seconds": 26.344,
+    "event": "completed",
+    "task_id": "TASK-0008",
+    "vm_id": "VM-027",
+    "cpu_cores_released": 2,
+    "memory_gib_released": 36.23
+  },
+  {
+    "sequence": 60,
+    "time_seconds": 30.816,
+    "event": "completed",
+    "task_id": "TASK-0004",
+    "vm_id": "VM-021",
+    "cpu_cores_released": 8,
+    "memory_gib_released": 40.45
+  }
+]

@@ -1,0 +1,407 @@
+{
+  "task_count": 50,
+  "seed": 42,
+  "provenance": "Synthetic workload generated for simulation; not a real production trace.",
+  "tasks": [
+    {
+      "task_id": "TASK-0001",
+      "cpu_cores": 1,
+      "memory_gib": 47.52,
+      "baseline_runtime_seconds": 70.1,
+      "priority": 2,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0002",
+      "cpu_cores": 2,
+      "memory_gib": 19.0,
+      "baseline_runtime_seconds": 22.15,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0003",
+      "cpu_cores": 1,
+      "memory_gib": 18.07,
+      "baseline_runtime_seconds": 176.1,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0004",
+      "cpu_cores": 8,
+      "memory_gib": 18.96,
+      "baseline_runtime_seconds": 197.12,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0005",
+      "cpu_cores": 3,
+      "memory_gib": 2.4,
+      "baseline_runtime_seconds": 63.45,
+      "priority": 3,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0006",
+      "cpu_cores": 4,
+      "memory_gib": 1.77,
+      "baseline_runtime_seconds": 205.69,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0007",
+      "cpu_cores": 8,
+      "memory_gib": 17.28,
+      "baseline_runtime_seconds": 233.95,
+      "priority": 4,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0008",
+      "cpu_cores": 5,
+      "memory_gib": 53.12,
+      "baseline_runtime_seconds": 154.17,
+      "priority": 3,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0009",
+      "cpu_cores": 1,
+      "memory_gib": 0.61,
+      "baseline_runtime_seconds": 66.28,
+      "priority": 3,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0010",
+      "cpu_cores": 2,
+      "memory_gib": 12.32,
+      "baseline_runtime_seconds": 117.02,
+      "priority": 3,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0011",
+      "cpu_cores": 12,
+      "memory_gib": 13.61,
+      "baseline_runtime_seconds": 75.07,
+      "priority": 1,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0012",
+      "cpu_cores": 4,
+      "memory_gib": 2.82,
+      "baseline_runtime_seconds": 100.38,
+      "priority": 5,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0013",
+      "cpu_cores": 1,
+      "memory_gib": 2.03,
+      "baseline_runtime_seconds": 22.22,
+      "priority": 3,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0014",
+      "cpu_cores": 1,
+      "memory_gib": 1.89,
+      "baseline_runtime_seconds": 227.15,
+      "priority": 3,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0015",
+      "cpu_cores": 13,
+      "memory_gib": 28.34,
+      "baseline_runtime_seconds": 159.64,
+      "priority": 2,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0016",
+      "cpu_cores": 1,
+      "memory_gib": 3.04,
+      "baseline_runtime_seconds": 136.27,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0017",
+      "cpu_cores": 2,
+      "memory_gib": 1.07,
+      "baseline_runtime_seconds": 239.45,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0018",
+      "cpu_cores": 1,
+      "memory_gib": 13.81,
+      "baseline_runtime_seconds": 49.39,
+      "priority": 2,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0019",
+      "cpu_cores": 1,
+      "memory_gib": 3.23,
+      "baseline_runtime_seconds": 149.07,
+      "priority": 4,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0020",
+      "cpu_cores": 1,
+      "memory_gib": 2.8,
+      "baseline_runtime_seconds": 40.77,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0021",
+      "cpu_cores": 1,
+      "memory_gib": 4.87,
+      "baseline_runtime_seconds": 50.59,
+      "priority": 1,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0022",
+      "cpu_cores": 1,
+      "memory_gib": 2.15,
+      "baseline_runtime_seconds": 38.94,
+      "priority": 3,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0023",
+      "cpu_cores": 7,
+      "memory_gib": 9.99,
+      "baseline_runtime_seconds": 186.56,
+      "priority": 5,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0024",
+      "cpu_cores": 2,
+      "memory_gib": 4.04,
+      "baseline_runtime_seconds": 40.17,
+      "priority": 3,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0025",
+      "cpu_cores": 2,
+      "memory_gib": 15.61,
+      "baseline_runtime_seconds": 142.66,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0026",
+      "cpu_cores": 3,
+      "memory_gib": 31.3,
+      "baseline_runtime_seconds": 134.86,
+      "priority": 2,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0027",
+      "cpu_cores": 3,
+      "memory_gib": 8.67,
+      "baseline_runtime_seconds": 211.3,
+      "priority": 4,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0028",
+      "cpu_cores": 2,
+      "memory_gib": 22.89,
+      "baseline_runtime_seconds": 104.77,
+      "priority": 3,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0029",
+      "cpu_cores": 2,
+      "memory_gib": 2.16,
+      "baseline_runtime_seconds": 65.56,
+      "priority": 3,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0030",
+      "cpu_cores": 4,
+      "memory_gib": 37.76,
+      "baseline_runtime_seconds": 16.62,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0031",
+      "cpu_cores": 1,
+      "memory_gib": 6.91,
+      "baseline_runtime_seconds": 30.94,
+      "priority": 2,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0032",
+      "cpu_cores": 7,
+      "memory_gib": 17.37,
+      "baseline_runtime_seconds": 177.75,
+      "priority": 5,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0033",
+      "cpu_cores": 4,
+      "memory_gib": 25.16,
+      "baseline_runtime_seconds": 196.69,
+      "priority": 2,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0034",
+      "cpu_cores": 7,
+      "memory_gib": 11.5,
+      "baseline_runtime_seconds": 107.5,
+      "priority": 1,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0035",
+      "cpu_cores": 1,
+      "memory_gib": 13.03,
+      "baseline_runtime_seconds": 91.34,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0036",
+      "cpu_cores": 1,
+      "memory_gib": 4.41,
+      "baseline_runtime_seconds": 46.54,
+      "priority": 2,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0037",
+      "cpu_cores": 4,
+      "memory_gib": 14.02,
+      "baseline_runtime_seconds": 31.96,
+      "priority": 5,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0038",
+      "cpu_cores": 1,
+      "memory_gib": 62.02,
+      "baseline_runtime_seconds": 223.43,
+      "priority": 2,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0039",
+      "cpu_cores": 2,
+      "memory_gib": 3.98,
+      "baseline_runtime_seconds": 209.55,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0040",
+      "cpu_cores": 1,
+      "memory_gib": 0.99,
+      "baseline_runtime_seconds": 74.67,
+      "priority": 4,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0041",
+      "cpu_cores": 4,
+      "memory_gib": 1.45,
+      "baseline_runtime_seconds": 81.76,
+      "priority": 1,
+      "workload_type": "compute-heavy"
+    },
+    {
+      "task_id": "TASK-0042",
+      "cpu_cores": 1,
+      "memory_gib": 24.0,
+      "baseline_runtime_seconds": 27.86,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0043",
+      "cpu_cores": 6,
+      "memory_gib": 3.88,
+      "baseline_runtime_seconds": 129.26,
+      "priority": 2,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0044",
+      "cpu_cores": 1,
+      "memory_gib": 3.38,
+      "baseline_runtime_seconds": 226.86,
+      "priority": 5,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0045",
+      "cpu_cores": 2,
+      "memory_gib": 13.56,
+      "baseline_runtime_seconds": 146.33,
+      "priority": 5,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0046",
+      "cpu_cores": 1,
+      "memory_gib": 2.76,
+      "baseline_runtime_seconds": 85.69,
+      "priority": 3,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0047",
+      "cpu_cores": 2,
+      "memory_gib": 1.96,
+      "baseline_runtime_seconds": 224.03,
+      "priority": 1,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0048",
+      "cpu_cores": 2,
+      "memory_gib": 1.4,
+      "baseline_runtime_seconds": 62.96,
+      "priority": 3,
+      "workload_type": "general"
+    },
+    {
+      "task_id": "TASK-0049",
+      "cpu_cores": 2,
+      "memory_gib": 28.17,
+      "baseline_runtime_seconds": 98.14,
+      "priority": 2,
+      "workload_type": "memory-light"
+    },
+    {
+      "task_id": "TASK-0050",
+      "cpu_cores": 3,
+      "memory_gib": 19.67,
+      "baseline_runtime_seconds": 237.13,
+      "priority": 5,
+      "workload_type": "general"
+    }
+  ]
+}

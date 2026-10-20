@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local VM assignment optimization and capacity-aware scheduling simulator.">
+  <title>VM Lab — Scheduling Optimization Engine</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="VM Lab home">
+        <span class="brand-mark">V<span>M</span></span>
+        <span class="brand-copy"><b>VM LAB</b><small>OPTIMIZATION ENGINE</small></span>
+      </a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="#overview" class="nav-item active"><span>▦</span> Overview</a>
+        <a href="#run" class="nav-item"><span>⌁</span> Run experiment</a>
+        <a href="#assignments" class="nav-item"><span>⇄</span> Assignments</a>
+        <a href="#inventory" class="nav-item"><span>▤</span> VM inventory</a>
+        <a href="#history" class="nav-item"><span>◷</span> Run history</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="local-card">
+        <div class="local-led"></div>
+        <div><b>Local simulation</b><small>No cloud resources deployed</small></div>
+      </div>
+      <div class="sidebar-foot">VM SCHEDULER <span>v1.0</span></div>
+    </aside>
+
+    <main class="main-content" id="top">
+      <header class="topbar">
+        <div class="breadcrumb">Workspace <span>/</span> <b>Scheduling overview</b></div>
+        <div class="topbar-right"><span class="api-dot" id="api-dot"></span><span id="api-status">Connecting to local API…</span><span class="topbar-divider"></span><span class="topbar-date" id="today-label"></span></div>
+      </header>
+
+      <section class="page-heading" id="overview">
+        <div>
+          <div class="eyebrow">RESOURCE ALLOCATION / OPTIMIZATION TECHNIQUES</div>
+          <h1>Scheduling cockpit<span class="title-period">.</span></h1>
+          <p>Assign tasks across 60 VM profiles, simulate CPU/RAM usage, and compare optimization approaches.</p>
+        </div>
+        <div class="page-badges"><span class="badge badge-neutral"><span class="badge-dot"></span> Synthetic workload</span><span class="badge badge-outline">OT · AI/ML</span></div>
+      </section>
+
+      <section class="stats-grid" aria-label="Latest run metrics">
+        <article class="stat-card"><div class="stat-top"><span>Tasks processed</span><span class="stat-icon blue">▦</span></div><div class="stat-value" id="stat-tasks">—</div><div class="stat-caption" id="stat-tasks-caption">No run yet</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Simulated makespan</span><span class="stat-icon violet">◷</span></div><div class="stat-value"><span id="stat-makespan">—</span><small>sec</small></div><div class="stat-caption">Wall-clock time in the model</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Average wait</span><span class="stat-icon amber">⇥</span></div><div class="stat-value"><span id="stat-wait">—</span><small>sec</small></div><div class="stat-caption">Queue wait before task starts</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Peak CPU utilization</span><span class="stat-icon green">⌁</span></div><div class="stat-value"><span id="stat-cpu">—</span><small>%</small></div><div class="stat-caption">Peak aggregate across the run</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Solver time</span><span class="stat-icon pink">ϟ</span></div><div class="stat-value"><span id="stat-solver">—</span><small>s</small></div><div class="stat-caption">Depends on workload and hardware</div></article>
+      </section>
+
+      <section class="panel run-panel" id="run">
+        <div class="panel-heading">
+          <div><div class="section-kicker">EXPERIMENT CONTROL</div><h2>Run a scheduling experiment</h2><p>Use one workload seed to reproduce and compare results.</p></div>
+          <div class="panel-heading-meta"><span class="pulse-mark"></span> READY TO SIMULATE</div>
+        </div>
+        <div class="controls-grid">
+          <label class="control-field"><span>Scheduling approach</span><select id="algorithm"><option value="milp">MILP · Mathematical optimization</option><option value="hungarian">Hungarian · Assignment method</option><option value="ga">Genetic Algorithm · Metaheuristic</option><option value="compare">Compare all three</option></select></label>
+          <label class="control-field"><span>Task requests</span><select id="request-count"><option value="50">50 tasks · Quick run</option><option value="100">100 tasks · Standard</option><option value="200" selected>200 tasks · Benchmark</option><option value="300">300 tasks · Heavy</option><option value="500">500 tasks · Stress test</option></select></label>
+          <label class="control-field seed-field"><span>Random seed</span><input type="number" id="seed" value="42" min="0" max="2147483647"></label>
+          <button class="button button-primary" id="run-button"><span class="button-symbol">▶</span><span id="run-button-label">Run experiment</span></button>
+        </div>
+        <div class="run-hint"><span class="hint-icon">ⓘ</span><span>Training is not performed in the browser. This uses optimization algorithms and synthetic runtimes; no real VMs or tasks are launched.</span><button class="text-button" id="toggle-advanced">Advanced settings <span>⌄</span></button></div>
+        <div class="advanced-row hidden" id="advanced-row"><label class="control-field"><span>GA population</span><input type="number" id="ga-population" min="4" max="200" value="32"></label><label class="control-field"><span>GA generations</span><input type="number" id="ga-generations" min="1" max="500" value="60"></label><label class="control-field"><span>MILP time limit (sec)</span><input type="number" id="milp-time-limit" min="1" max="300" value="30"></label></div>
+        <div id="run-status" class="run-status hidden" role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel timeline-panel">
+          <div class="panel-heading compact"><div><div class="section-kicker">SIMULATED EXECUTION</div><h2>Resource activity</h2><p id="timeline-subtitle">Run an experiment to populate the timeline.</p></div><div class="chart-legend"><span><i class="legend-cpu"></i> CPU</span><span><i class="legend-memory"></i> Memory</span></div></div>
+          <div class="chart-wrap"><canvas id="timeline-chart" aria-label="CPU and memory utilization over simulated time" role="img"></canvas><div class="chart-empty" id="chart-empty"><span class="empty-mark">⌁</span><b>Waiting for a simulation</b><small>Resource utilization will appear here.</small></div></div>
+          <div class="chart-foot"><span>SIMULATION TIME (SECONDS)</span><span id="timeline-range">—</span></div>
+        </article>
+        <article class="panel algo-panel">
+          <div class="panel-heading compact"><div><div class="section-kicker">METHOD COMPARISON</div><h2>Algorithm results</h2><p id="comparison-subtitle">Run “Compare all three” to benchmark.</p></div></div>
+          <div class="algo-list" id="algorithm-results"><div class="algo-placeholder">Comparison results appear after a benchmark.</div></div>
+          <div class="objective-note"><span>i</span><p>Objective scores are dimensionless. Lower scores indicate a lower value of the configured assignment objective—not a rupee price.</p></div>
+        </article>
+      </section>
+
+      <section class="panel assignments-panel" id="assignments">
+        <div class="panel-heading table-heading">
+          <div><div class="section-kicker">TASK ROUTING</div><h2>Task assignments <span class="count-pill" id="assignment-count">0</span></h2><p id="assignments-subtitle">The latest schedule will appear here.</p></div>
+          <div class="table-actions"><div class="search-box"><span>⌕</span><input id="assignment-search" placeholder="Search task or VM…" aria-label="Search task or VM"></div><button class="button button-secondary" id="export-button" disabled>↓ Export CSV</button></div>
+        </div>
+        <div class="table-scroll"><table class="data-table"><thead><tr><th>TASK ID</th><th>ASSIGNED VM</th><th>CPU / RAM</th><th>RUNTIME</th><th>START</th><th>FINISH</th><th>WAIT</th><th>STATUS</th></tr></thead><tbody id="assignment-rows"><tr><td colspan="8" class="empty-table">No assignments yet. Run an experiment to start.</td></tr></tbody></table></div>
+        <div class="table-footer"><span id="assignment-footer">Showing 0 assignments</span><span>Times are simulated estimates</span></div>
+      </section>
+
+      <section class="panel inventory-panel" id="inventory">
+        <div class="panel-heading table-heading"><div><div class="section-kicker">COMPUTE FLEET</div><h2>VM inventory <span class="count-pill" id="vm-count">60</span></h2><p>Static SKU profiles loaded from the project JSON file.</p></div><div class="table-actions"><div class="search-box"><span>⌕</span><input id="vm-search" placeholder="Search SKU or VM ID…" aria-label="Search VMs"></div><span class="badge badge-outline">Catalog mode</span></div></div>
+        <div class="table-scroll inventory-scroll"><table class="data-table"><thead><tr><th>VM ID</th><th>SKU</th><th>VCPU</th><th>MEMORY</th><th>ASSIGNED TASKS</th><th>PEAK CPU</th><th>PEAK MEMORY</th><th>STATUS</th></tr></thead><tbody id="vm-rows"><tr><td colspan="8" class="empty-table">Loading inventory…</td></tr></tbody></table></div>
+        <div class="table-footer"><span id="vm-footer">Loading VM catalog</span><span>Hourly prices are not configured</span></div>
+      </section>
+
+      <section class="panel history-panel" id="history">
+        <div class="panel-heading table-heading"><div><div class="section-kicker">PERSISTED LOCALLY</div><h2>Recent experiments</h2><p>Results are stored in a local SQLite database on this computer.</p></div><button class="button button-secondary" id="refresh-history">↻ Refresh</button></div>
+        <div class="table-scroll"><table class="data-table"><thead><tr><th>RUN ID</th><th>CREATED</th><th>ALGORITHM</th><th>TASKS</th><th>MAKESPAN</th><th>OBJECTIVE</th><th></th></tr></thead><tbody id="history-rows"><tr><td colspan="7" class="empty-table">No saved runs yet.</td></tr></tbody></table></div>
+      </section>
+
+      <footer class="footer"><div><b>VM LAB</b> · VM Assignment and Scheduling Optimization Engine</div><div><span class="footer-dot"></span> Local simulation only <span class="footer-sep">·</span> No external cloud deployment</div></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+</body>
+</html>
