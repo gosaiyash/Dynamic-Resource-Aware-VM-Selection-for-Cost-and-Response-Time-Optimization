@@ -6,14 +6,7 @@ from scipy.sparse import coo_matrix
 
 def run_milp(cost_matrix: np.ndarray, feasible: np.ndarray, seed: int = 42,
              time_limit: float = 30.0) -> tuple[list[int], dict]:
-    """Solve the binary task-to-assignment-rank model with SciPy/HiGHS.
 
-    x[i,j] = 1 iff task i is assigned to rank slot j. Every task gets exactly
-    one slot; each slot hosts at most one task. CPU/RAM-incompatible variables
-    are fixed to zero. A feasible incumbent at the time limit is returned only
-    if it can be checked as a complete unique assignment; solver metadata says
-    whether optimality was actually proven.
-    """
     n, m = cost_matrix.shape
     var_count = n * m
     variable_indices = np.arange(var_count, dtype=np.int64)

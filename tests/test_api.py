@@ -23,7 +23,8 @@ def test_health_inventory_and_dashboard():
 
     dashboard = client.get("/")
     assert dashboard.status_code == 200
-    assert "Scheduling cockpit" in dashboard.text
+    assert "VM scheduling" in dashboard.text
+    assert 'id="requests"' in dashboard.text
 
 
 def test_api_run_history_and_csv_export(tmp_path, monkeypatch):
@@ -37,6 +38,8 @@ def test_api_run_history_and_csv_export(tmp_path, monkeypatch):
     assert payload["task_count"] == 8
     assert payload["metrics"]["completed_task_count"] == 8
     assert len(payload["assignments"]) == 8
+    generated = client.post("/api/v1/workloads/generate", json={"requests": 8, "seed": 19}).json()
+    assert payload["requests"] == generated["tasks"]
     assert len(payload["vm_summary"]) == 60
     assert payload["simulation_summary"]["is_simulation"] is True
 
@@ -51,6 +54,7 @@ def test_api_run_history_and_csv_export(tmp_path, monkeypatch):
     detail = client.get(f"/api/v1/assignments/{payload['run_id']}")
     assert detail.status_code == 200
     assert detail.json()["run_id"] == payload["run_id"]
+    assert detail.json()["requests"] == payload["requests"]
 
     report = client.get(f"/api/v1/assignments/{payload['run_id']}/report.csv")
     assert report.status_code == 200
@@ -81,3 +85,17 @@ def test_compare_endpoint_runs_all_three_methods(tmp_path, monkeypatch):
     assert len(payload["comparison"]) == 3
     assert all(run["task_count"] == 6 for run in payload["runs"])
     assert all(run["metrics"]["completed_task_count"] == 6 for run in payload["runs"])
+    assert all(run["requests"] == payload["runs"][0]["requests"] for run in payload["runs"])
+
+
+def test_original_request_inputs_survive_scheduling_and_history(tmp_path, monkeypatch):
+    monkeypatch.setenv("VM_SCHEDULER_DB", str(tmp_path / "request-inputs.sqlite3"))
+    task = {"task_id": "DEMO-INPUT", "cpu_cores": 2, "memory_gib": 3.5,
+            "baseline_runtime_seconds": 123.45, "priority": 5, "workload_type": "college-demo"}
+    response = client.post("/api/v1/assignments", json={"algorithm": "hungarian", "tasks": [task]})
+    assert response.status_code == 200, response.text
+    run = response.json()
+    assert run["requests"] == [task]
+    assert run["assignments"][0]["runtime_seconds"] != task["baseline_runtime_seconds"]
+    saved = client.get(f"/api/v1/assignments/{run['run_id']}").json()
+    assert saved["requests"] == [task]

@@ -27,6 +27,7 @@ def load_inventory(path: str | Path, expected_count: int | None = 60) -> list[VM
                 ram_gib=float(item["ram_value"]),
                 actual_hourly_price=(float(item["actual_hourly_price"])
                     if item.get("actual_hourly_price") is not None else None),
+                series=str(item["series"]) if item.get("series") else None,
             )
         except (KeyError, TypeError, ValueError) as exc:
             raise InventoryError(f"Profile at index {i} is missing a valid required field: {exc}") from exc

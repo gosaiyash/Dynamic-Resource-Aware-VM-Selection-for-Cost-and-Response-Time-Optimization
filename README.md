@@ -118,6 +118,19 @@ The MILP solver reported an optimal solution for the assignment-rank matrix on t
 
 Interactive API documentation: **http://127.0.0.1:8000/docs** while the local server is running.
 
+### Inspect request data in the dashboard
+
+The **Request data** section previews the selected workload before scheduling. It shows
+each request's ID, workload type, CPU cores, memory, original baseline runtime, and priority.
+Search requests, filter by priority, expand **Details** for an explanation, or download
+the complete input workload as JSON. Summary totals describe requested resources, not
+simultaneous resource usage. The field guide explains how each input affects scheduling.
+
+New runs retain these original inputs in the API's `requests` field and in saved history.
+Older saved runs display their known fields and mark missing baseline runtimes as unavailable.
+After comparing all three algorithms, select an algorithm in the comparison panel to view
+its assignments, metrics, and resource timeline.
+
 Example JSON for `POST /api/v1/assignments`:
 
 ```json

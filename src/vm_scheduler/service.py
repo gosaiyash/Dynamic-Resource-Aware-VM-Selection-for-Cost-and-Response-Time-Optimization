@@ -1,6 +1,7 @@
 """Application service orchestration shared by CLI and HTTP API."""
 from __future__ import annotations
 from datetime import datetime, timezone
+from dataclasses import asdict
 import math
 import uuid
 from typing import Any
@@ -60,6 +61,7 @@ def build_run_payload(
         vm_summary.append({
             "vm_id": vm.vm_id,
             "sku": vm.sku,
+            "series": vm.series,
             "vcpus": vm.vcpus,
             "ram_gib": vm.ram_gib,
             "actual_hourly_price": vm.actual_hourly_price,
@@ -99,6 +101,7 @@ def build_run_payload(
         "algorithm": algorithm,
         "seed": seed,
         "task_count": len(tasks),
+        "requests": [asdict(task) for task in tasks],
         "vm_count": len(vms),
         "solver_time_seconds": result["solver_time_seconds"],
         "solver_metadata": result["solver_metadata"],

@@ -12,11 +12,7 @@ def _objective(chromosome: list[int], cost: np.ndarray, feasible: np.ndarray) ->
 
 
 def _find_feasible_matching(cost: np.ndarray, feasible: np.ndarray, rng: random.Random) -> list[int]:
-    """Find a feasible unique-slot matching using augmenting paths, not Hungarian.
-
-    This is a repair/initialization helper for the GA. It is not used to optimize
-    the objective; randomized candidate ordering helps create population diversity.
-    """
+    
     n, m = feasible.shape
     slot_owner: dict[int, int] = {}
     task_order = list(range(n))
@@ -76,7 +72,7 @@ def _make_individual(cost: np.ndarray, feasible: np.ndarray, rng: random.Random)
 
 
 def _crossover(a: list[int], b: list[int], rng: random.Random) -> list[int]:
-    """Order crossover keeps chromosomes as unique permutations of slot IDs."""
+    
     n = len(a)
     if n < 2:
         return a.copy()
@@ -93,7 +89,7 @@ def _crossover(a: list[int], b: list[int], rng: random.Random) -> list[int]:
 
 
 def _repair(chromosome: list[int], cost: np.ndarray, feasible: np.ndarray, rng: random.Random) -> list[int]:
-    """Preserve valid genes where possible and fill invalid/duplicate genes."""
+    
     n, m = feasible.shape
     used: set[int] = set()
     repaired = chromosome.copy()
@@ -123,7 +119,6 @@ def _repair(chromosome: list[int], cost: np.ndarray, feasible: np.ndarray, rng: 
 
 def _mutate(chromosome: list[int], cost: np.ndarray, feasible: np.ndarray,
             rng: random.Random, rate: float) -> list[int]:
-    """Try a slot move or feasible swap; preserve a valid chromosome."""
     child = chromosome.copy()
     if rng.random() >= rate or len(child) < 1:
         return child
@@ -147,7 +142,7 @@ def _mutate(chromosome: list[int], cost: np.ndarray, feasible: np.ndarray,
 
 def run_genetic(cost_matrix: np.ndarray, feasible: np.ndarray, seed: int = 42,
                 population_size: int = 32, generations: int = 60, mutation_rate: float = 0.2) -> list[int]:
-    """Minimize assignment score through GA operators; no exact solver seeds it."""
+    
     rng = random.Random(seed)
     population_size = max(4, int(population_size))
     population = [_make_individual(cost_matrix, feasible, rng) for _ in range(population_size)]

@@ -9,6 +9,7 @@ class VM:
     vcpus: int
     ram_gib: float
     actual_hourly_price: float | None = None
+    series: str | None = None
 
 @dataclass(frozen=True)
 class Task:

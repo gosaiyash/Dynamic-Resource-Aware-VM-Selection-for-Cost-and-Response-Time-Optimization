@@ -128,7 +128,8 @@ def vms():
         **inventory_summary(inventory),
         "vms": [
             {"vm_id": vm.vm_id, "sku": vm.sku, "vcpus": vm.vcpus,
-             "ram_gib": vm.ram_gib, "actual_hourly_price": vm.actual_hourly_price}
+             "ram_gib": vm.ram_gib, "actual_hourly_price": vm.actual_hourly_price,
+             "series": vm.series}
             for vm in inventory
         ],
     }
